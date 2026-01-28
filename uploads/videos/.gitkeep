@@ -1,0 +1,2 @@
+# This directory stores uploaded videos
+# Files are excluded from git - use cloud storage in production
